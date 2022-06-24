@@ -7,4 +7,4 @@ Map of the database tables.
 List of Yomp features.
 
 ## [State Shape](https://github.com/elabbit/Yomp/wiki/State-Shape)
-Shape of the store shape.
+Shape of the store state.
